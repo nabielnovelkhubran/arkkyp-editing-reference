@@ -1,0 +1,11 @@
+out/
+__pycache__/
+.venv/
+.env
+.env.*
+credentials.json
+token.json
+client_secrets.json
+*.mp4
+*.wav
+*.mp3
